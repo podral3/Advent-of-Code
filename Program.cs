@@ -1,5 +1,6 @@
-﻿using Advent_of_Code_2024._2025.Day2;
-using AdventOfCode._2025.Day1;
+﻿
+using AoC2026.Day1;
+
 
 
 Day1 day = new();
